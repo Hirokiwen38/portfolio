@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>Wendolyne | Portfolio</title>
+    <style>
+      :root {
+        --bg: #0f1220; --bg-soft:#151931; --card:#1b2140;
+        --txt:#e9ecf5; --muted:#b9c0d9; --acc:#7c5cff;
+        --ring: rgba(124,92,255,0.4); --shadow: 0 10px 30px rgba(0,0,0,.35);
+      }
+      *{box-sizing:border-box}
+      html,body,#app{height:100%}
+      body{margin:0; font-family: ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial; background:var(--bg); color:var(--txt)}
+      a{color:inherit; text-decoration:none}
+      .container{max-width:1080px; margin:0 auto; padding:0 20px}
+      .btn{display:inline-flex; align-items:center; gap:.5rem; padding:.8rem 1.2rem; border-radius:10px; background:var(--acc); color:#fff; font-weight:600; border:1px solid transparent; box-shadow:var(--shadow); transition:.2s}
+      .btn:hover{transform:translateY(-2px)}
+      .btn.outline{background:transparent; border-color:var(--acc)}
+      .card{background:var(--card); border:1px solid rgba(255,255,255,.06); border-radius:16px; box-shadow:var(--shadow)}
+      .chips{display:flex; flex-wrap:wrap; gap:.5rem}
+      .chip{padding:.35rem .6rem; border-radius:999px; background:var(--bg-soft); border:1px solid rgba(255,255,255,.08); font-size:.85rem; color:var(--muted)}
+      .section{padding:60px 0}
+      .sticky-tabs{position:sticky; top:0; z-index:50; backdrop-filter: blur(8px); background:linear-gradient(180deg, rgba(15,18,32,0.85), rgba(15,18,32,0.6))}
+      .tabs{display:flex; gap:.6rem; padding:12px; border-bottom:1px solid rgba(255,255,255,.08)}
+      .tab{padding:.6rem 1rem; border-radius:10px; font-weight:600; color:var(--muted); border:1px solid transparent; cursor:pointer}
+      .tab[aria-selected="true"]{color:#fff; background:var(--bg-soft); border-color:rgba(255,255,255,.12)}
+      .grid{display:grid; gap:16px}
+      @media(min-width:720px){ .grid.cols-3{grid-template-columns:repeat(3,1fr)} .grid.cols-2{grid-template-columns:repeat(2,1fr)} }
+      .fade-up{opacity:0; transform:translateY(12px); transition:opacity .5s ease, transform .5s ease}
+      .fade-up.is-visible{opacity:1; transform:translateY(0)}
+      input,textarea{width:100%; padding:.9rem 1rem; border-radius:12px; border:1px solid rgba(255,255,255,.12); background:var(--bg-soft); color:var(--txt); outline:none}
+      input:focus,textarea:focus{box-shadow:0 0 0 3px var(--ring); border-color:var(--acc)}
+      label{font-size:.9rem; color:var(--muted)}
+      .hero{padding:96px 0 40px; display:grid; gap:24px; align-items:center}
+      @media(min-width:900px){ .hero{grid-template-columns:280px 1fr} }
+      .avatar{width:240px; height:240px; border-radius:24px; object-fit:cover; border:2px solid rgba(255,255,255,.1)}
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
