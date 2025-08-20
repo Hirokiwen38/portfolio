@@ -38,6 +38,7 @@
 
 .about-card:hover {
   transform: scale(1.03) translateY(-4px);
-  box-shadow: 0 12px 30px rgba(0,0,0,0.25); 
+  box-shadow: 0 10px 25px rgba(124, 58, 237, 0.4), 
+              0 0 15px rgba(124, 58, 237, 0.6); 
 }
 </style>

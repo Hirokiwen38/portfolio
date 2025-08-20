@@ -1,6 +1,5 @@
 <script setup>
 const projects = [
-
   {
     title:'Portfolio',
     about:'Single Page Application built with Vue, featuring accessible tab navigation, elegant animations, and full dark mode support.',
@@ -13,7 +12,7 @@ const projects = [
 
 <template>
   <div class="grid cols-3">
-    <article v-for="p in projects" :key="p.title" class="card" style="overflow:hidden">
+    <article v-for="p in projects" :key="p.title" class="card project-card">
       <img :src="p.img" :alt="p.title" loading="lazy" style="width:100%; height:160px; object-fit:cover; display:block;">
       <div style="padding:16px">
         <h3 style="margin:0 0 6px">{{ p.title }}</h3>
@@ -29,3 +28,16 @@ const projects = [
     </article>
   </div>
 </template>
+
+<style scoped>
+.project-card {
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(124, 58, 237, 0.4), 
+              0 0 15px rgba(124, 58, 237, 0.6);
+}
+</style>
