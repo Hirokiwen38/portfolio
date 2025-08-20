@@ -1,26 +1,13 @@
 <script setup>
 const projects = [
-  // {
-  //   title:'POS Odoo Custom',
-  //   about:'Customizaciones de POS y contabilidad, traducciones y UI.',
-  //   tech:['Odoo','Python','XML','JS'],
-  //   links:{ github:'#', demo:'#' },
-  //   img:'/p1.jpg'
-  // },
+
   {
-    title:'Portfolio SPA',
-    about:'SPA en Vue con tabs accesibles, animaciones y dark mode.',
-    tech:['Vue 3','Vite'],
-    links:{ github:'#', demo:'#' },
-    img:'/p2.jpg'
+    title:'Portfolio',
+    about:'Single Page Application built with Vue, featuring accessible tab navigation, elegant animations, and full dark mode support.',
+    tech:['Vue 3','Vite','HTML','CSS','JavaScript'],
+    links:{ github:'https://github.com/Hirokiwen38/portfolio', demo:'#' },
+    img:'/images/portfoliowen.jpg'
   },
-  // {
-  //   title:'Smartsheet Connector',
-  //   about:'Formulario HTML a Smartsheet vía API con validaciones.',
-  //   tech:['JS','API'],
-  //   links:{ github:'#', demo:'#' },
-  //   img:'/p3.jpg'
-  // },
 ]
 </script>
 
